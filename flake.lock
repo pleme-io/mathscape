@@ -976,11 +976,11 @@
     "crate2nix_7": {
       "flake": false,
       "locked": {
-        "lastModified": 1797517462,
-        "narHash": "sha256-veGKu5xyTR4WfH8Wspw3Ms4wVs+TtT2eiQDBGCm0NGw=",
+        "lastModified": 1797701538,
+        "narHash": "sha256-LRtuWyeZsZhxi7xmbjZR1cV0D9Uf032E4S3lHJCnqHI=",
         "owner": "nix-community",
         "repo": "crate2nix",
-        "rev": "45fc8169399e9a5dd68db945178184579a2393e0",
+        "rev": "3e12be7e8163b6bd2da39014f384464048d207a3",
         "type": "github"
       },
       "original": {
@@ -7033,11 +7033,11 @@
         "tatara-lisp": "tatara-lisp_2"
       },
       "locked": {
-        "lastModified": 1797520741,
-        "narHash": "sha256-C0h7qtCS2WoGE5Cg2rzHzgR92N3z8fSGDasBYBq91R4=",
+        "lastModified": 1797973674,
+        "narHash": "sha256-WGk6FYMogsgkA9G0ddNOs2yr68qMppmeeMQOvhcvL78=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "16303590b4f84467a4499aa114984a7581fba261",
+        "rev": "488f815500775e586b7357849f58ff2b81e67e14",
         "type": "github"
       },
       "original": {
