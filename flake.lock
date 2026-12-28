@@ -976,11 +976,11 @@
     "crate2nix_7": {
       "flake": false,
       "locked": {
-        "lastModified": 1797701538,
-        "narHash": "sha256-LRtuWyeZsZhxi7xmbjZR1cV0D9Uf032E4S3lHJCnqHI=",
+        "lastModified": 1798304150,
+        "narHash": "sha256-qbqhYSn9IAFogeesVn158zStQ2p518Gl4uKSUGG7Nu8=",
         "owner": "nix-community",
         "repo": "crate2nix",
-        "rev": "3e12be7e8163b6bd2da39014f384464048d207a3",
+        "rev": "1b70b79fbe84cbffa0d25658719731736042c0ba",
         "type": "github"
       },
       "original": {
@@ -1223,11 +1223,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798168838,
-        "narHash": "sha256-lgRN3MG42RfWIN8n/NxI+rARKRWqgic3OIu213CmaJA=",
+        "lastModified": 1798398955,
+        "narHash": "sha256-/Hrqw0rXPnVhd+jzMfaOGTacF7LYdmaIdjuhVIei3CU=",
         "owner": "cachix",
         "repo": "devenv",
-        "rev": "2653c61e7f4e8075956c8f01af3bb7ccb76d61e7",
+        "rev": "3e7e6941e0ce0fb4754a0c25e6523a25665cc142",
         "type": "github"
       },
       "original": {
@@ -1752,11 +1752,11 @@
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
-        "lastModified": 1798288973,
-        "narHash": "sha256-1ho33fVBwXYfoSXGH1KFuC+WZP7ZDdOdvb2LL6IYo8I=",
+        "lastModified": 1798376076,
+        "narHash": "sha256-L8YUqQKQT4o8sHc/4ZFOBtEqdZxzWbcYExMCAff3PRI=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "c29c9fd2322467c490bd254fbc8bd44c25051aa3",
+        "rev": "67c4d7923cd6474b91bfb9a775a0dd65f6f80d74",
         "type": "github"
       },
       "original": {
@@ -4916,11 +4916,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797287713,
-        "narHash": "sha256-aZrDUihGjGSriT9CkLF6pOE+trZno/7cBBHZQMQmL7c=",
+        "lastModified": 1798274299,
+        "narHash": "sha256-SeLAGbf9GkWqAEiXW0nEvtlhRIjqtQXuLZLfJk+n+zU=",
         "owner": "cachix",
         "repo": "nix",
-        "rev": "fcefd04f43e655f3bb52a18ee15febb940c218ea",
+        "rev": "5c2e35ac82dcc8ca0b5bf70b7b53a881840efc23",
         "type": "github"
       },
       "original": {
@@ -6655,11 +6655,11 @@
     "rust-analyzer-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798203553,
-        "narHash": "sha256-GWMDMg6hW7gvuNu0fdDHdvH5reKz0qrcKeyAUJiCthg=",
+        "lastModified": 1798309429,
+        "narHash": "sha256-q/tzVdThSqY/Y/EtNFduCMGMtP0Oeq9SF2UPrvR9PGA=",
         "owner": "rust-lang",
         "repo": "rust-analyzer",
-        "rev": "7a25ec2e3a7927483fe7a61937c6dbc4c47ed87c",
+        "rev": "28ea28964d5e8630bceedf6edb1bc86b325add4a",
         "type": "github"
       },
       "original": {
@@ -6927,11 +6927,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797517494,
-        "narHash": "sha256-l2At/GpEkBCFNqaXDXkRodtb08eN9uLBPyJDldTaP5Y=",
+        "lastModified": 1797949146,
+        "narHash": "sha256-iysXHosO2II5DEhOQnxPtXkEpsmIUqVPl7PZzj61NVs=",
         "owner": "pleme-io",
         "repo": "skill-lint",
-        "rev": "a58ac21990bd21d6ce2511851d1c8945ddc901d1",
+        "rev": "19c35d470ff89d14a467dd15904fc5e297a9afc0",
         "type": "github"
       },
       "original": {
@@ -7033,11 +7033,11 @@
         "tatara-lisp": "tatara-lisp_2"
       },
       "locked": {
-        "lastModified": 1798229912,
-        "narHash": "sha256-gLL8Vwi6hfM7F/ucpZ5VJxULigzfRuF9xQXL/EWhli4=",
+        "lastModified": 1798389154,
+        "narHash": "sha256-5rND7lp32VrHTCUe1ZGKIGEoxrRFT7SGfWm5vgrtBK8=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "f05d8f964e5f445d384ed5dda67e476b7e37e20d",
+        "rev": "14408314d8a72195cf389fb0a662fcfca72ccef3",
         "type": "github"
       },
       "original": {
@@ -7387,11 +7387,11 @@
         "substrate": "substrate_4"
       },
       "locked": {
-        "lastModified": 1797316019,
-        "narHash": "sha256-wPyzOQ8sFSuOvxqbp7naE+MYV9/e0X9DfizEPTfuLns=",
+        "lastModified": 1798302382,
+        "narHash": "sha256-/28R4J+IozbT66FEZ8IPR/JuBSyVJtpbb7K9MF8BNEM=",
         "owner": "pleme-io",
         "repo": "tatara-lisp",
-        "rev": "d0383334513c30d379058edc1fff9cb30124e38f",
+        "rev": "632a2c350179e31434683f4e4f47607e32b11085",
         "type": "github"
       },
       "original": {
