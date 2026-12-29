@@ -3,17 +3,64 @@
     "blue": {
       "inputs": {
         "crate2nix": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
           "crate2nix"
         ],
         "engenho": "engenho",
         "flake-utils": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
           "flake-utils"
         ],
         "helmworks": "helmworks_2",
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "blue",
+          "substrate",
+          "nixpkgs"
+        ],
+        "substrate": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate"
+        ],
+        "tameshi": "tameshi",
+        "tatara-rust-ast": "tatara-rust-ast"
+      },
+      "locked": {
+        "lastModified": 1796453918,
+        "narHash": "sha256-o3SupO2+85Hzoq1Go6KDuHHOosNZVPDeoU6bfgpR+qQ=",
+        "owner": "pleme-io",
+        "repo": "blue",
+        "rev": "680432e5471351ee4309fadc76f648b238f352c5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "blue",
+        "type": "github"
+      }
+    },
+    "blue_2": {
+      "inputs": {
+        "crate2nix": [
+          "substrate",
+          "tatara-lisp",
+          "crate2nix"
+        ],
+        "engenho": "engenho_2",
+        "flake-utils": [
+          "substrate",
+          "tatara-lisp",
+          "flake-utils"
+        ],
+        "helmworks": "helmworks_3",
         "nixpkgs": [
           "substrate",
           "tatara-lisp",
@@ -26,8 +73,8 @@
           "tatara-lisp",
           "substrate"
         ],
-        "tameshi": "tameshi",
-        "tatara-rust-ast": "tatara-rust-ast"
+        "tameshi": "tameshi_2",
+        "tatara-rust-ast": "tatara-rust-ast_2"
       },
       "locked": {
         "lastModified": 1796453918,
@@ -87,19 +134,27 @@
     "cachix_10": {
       "inputs": {
         "devenv": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
-          "crate2nix",
-          "crate2nix_stable"
+          "crate2nix"
         ],
         "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
-          "crate2nix",
-          "crate2nix_stable"
+          "crate2nix"
         ],
         "git-hooks": "git-hooks_10",
-        "nixpkgs": "nixpkgs_15"
+        "nixpkgs": "nixpkgs_16"
       },
       "locked": {
         "lastModified": 1767714506,
@@ -119,17 +174,29 @@
     "cachix_11": {
       "inputs": {
         "devenv": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
-          "crate2nix"
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable"
         ],
         "flake-compat": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
-          "crate2nix"
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable"
         ],
-        "git-hooks": "git-hooks_12",
-        "nixpkgs": "nixpkgs_20"
+        "git-hooks": "git-hooks_11",
+        "nixpkgs": "nixpkgs_17"
       },
       "locked": {
         "lastModified": 1767714506,
@@ -150,27 +217,19 @@
       "inputs": {
         "devenv": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv"
         ],
         "flake-compat": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "flake-compat"
         ],
         "git-hooks": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "git-hooks"
         ],
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
@@ -195,20 +254,16 @@
       "inputs": {
         "devenv": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix"
         ],
         "flake-compat": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix"
         ],
         "git-hooks": "git-hooks_13",
-        "nixpkgs": "nixpkgs_22"
+        "nixpkgs": "nixpkgs_21"
       },
       "locked": {
         "lastModified": 1767714506,
@@ -229,22 +284,18 @@
       "inputs": {
         "devenv": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable"
         ],
         "flake-compat": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable"
         ],
         "git-hooks": "git-hooks_14",
-        "nixpkgs": "nixpkgs_23"
+        "nixpkgs": "nixpkgs_22"
       },
       "locked": {
         "lastModified": 1767714506,
@@ -266,13 +317,9 @@
         "devenv": [
           "substrate",
           "tatara-lisp",
-          "substrate",
-          "tatara-lisp",
           "crate2nix"
         ],
         "flake-compat": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "crate2nix"
@@ -301,13 +348,9 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv"
         ],
         "flake-compat": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -318,14 +361,10 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "git-hooks"
         ],
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -354,14 +393,10 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix"
         ],
         "flake-compat": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -392,15 +427,11 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable"
         ],
         "flake-compat": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -410,6 +441,40 @@
         ],
         "git-hooks": "git-hooks_18",
         "nixpkgs": "nixpkgs_30"
+      },
+      "locked": {
+        "lastModified": 1767714506,
+        "narHash": "sha256-WaTs0t1CxhgxbIuvQ97OFhDTVUGd1HA+KzLZUZBhe0s=",
+        "owner": "cachix",
+        "repo": "cachix",
+        "rev": "894c649f0daaa38bbcfb21de64be47dfa7cd0ec9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "ref": "latest",
+        "repo": "cachix",
+        "type": "github"
+      }
+    },
+    "cachix_19": {
+      "inputs": {
+        "devenv": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix"
+        ],
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix"
+        ],
+        "git-hooks": "git-hooks_20",
+        "nixpkgs": "nixpkgs_34"
       },
       "locked": {
         "lastModified": 1767714506,
@@ -442,6 +507,137 @@
         ],
         "git-hooks": "git-hooks_2",
         "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1767714506,
+        "narHash": "sha256-WaTs0t1CxhgxbIuvQ97OFhDTVUGd1HA+KzLZUZBhe0s=",
+        "owner": "cachix",
+        "repo": "cachix",
+        "rev": "894c649f0daaa38bbcfb21de64be47dfa7cd0ec9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "ref": "latest",
+        "repo": "cachix",
+        "type": "github"
+      }
+    },
+    "cachix_20": {
+      "inputs": {
+        "devenv": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv"
+        ],
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "flake-compat"
+        ],
+        "git-hooks": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "git-hooks"
+        ],
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1777487137,
+        "narHash": "sha256-TuvKVBX60mqyMT6OB5JqVEh1YIWtFMR/igLCaCdC9tw=",
+        "owner": "cachix",
+        "repo": "cachix",
+        "rev": "a66a440c321d35f7193472c317f42a55ccd1cb93",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "ref": "latest",
+        "repo": "cachix",
+        "type": "github"
+      }
+    },
+    "cachix_21": {
+      "inputs": {
+        "devenv": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix"
+        ],
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix"
+        ],
+        "git-hooks": "git-hooks_21",
+        "nixpkgs": "nixpkgs_36"
+      },
+      "locked": {
+        "lastModified": 1767714506,
+        "narHash": "sha256-WaTs0t1CxhgxbIuvQ97OFhDTVUGd1HA+KzLZUZBhe0s=",
+        "owner": "cachix",
+        "repo": "cachix",
+        "rev": "894c649f0daaa38bbcfb21de64be47dfa7cd0ec9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "ref": "latest",
+        "repo": "cachix",
+        "type": "github"
+      }
+    },
+    "cachix_22": {
+      "inputs": {
+        "devenv": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable"
+        ],
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable"
+        ],
+        "git-hooks": "git-hooks_22",
+        "nixpkgs": "nixpkgs_37"
       },
       "locked": {
         "lastModified": 1767714506,
@@ -650,31 +846,30 @@
     "cachix_8": {
       "inputs": {
         "devenv": [
+          "pleme-linker",
           "substrate",
-          "devenv"
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix"
         ],
         "flake-compat": [
+          "pleme-linker",
           "substrate",
-          "devenv",
-          "flake-compat"
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix"
         ],
-        "git-hooks": [
-          "substrate",
-          "devenv",
-          "git-hooks"
-        ],
-        "nixpkgs": [
-          "substrate",
-          "devenv",
-          "nixpkgs"
-        ]
+        "git-hooks": "git-hooks_9",
+        "nixpkgs": "nixpkgs_14"
       },
       "locked": {
-        "lastModified": 1777487137,
-        "narHash": "sha256-TuvKVBX60mqyMT6OB5JqVEh1YIWtFMR/igLCaCdC9tw=",
+        "lastModified": 1767714506,
+        "narHash": "sha256-WaTs0t1CxhgxbIuvQ97OFhDTVUGd1HA+KzLZUZBhe0s=",
         "owner": "cachix",
         "repo": "cachix",
-        "rev": "a66a440c321d35f7193472c317f42a55ccd1cb93",
+        "rev": "894c649f0daaa38bbcfb21de64be47dfa7cd0ec9",
         "type": "github"
       },
       "original": {
@@ -687,24 +882,51 @@
     "cachix_9": {
       "inputs": {
         "devenv": [
+          "pleme-linker",
           "substrate",
-          "devenv",
-          "crate2nix"
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv"
         ],
         "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
-          "crate2nix"
+          "flake-compat"
         ],
-        "git-hooks": "git-hooks_9",
-        "nixpkgs": "nixpkgs_14"
+        "git-hooks": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "git-hooks"
+        ],
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "nixpkgs"
+        ]
       },
       "locked": {
-        "lastModified": 1767714506,
-        "narHash": "sha256-WaTs0t1CxhgxbIuvQ97OFhDTVUGd1HA+KzLZUZBhe0s=",
+        "lastModified": 1777487137,
+        "narHash": "sha256-TuvKVBX60mqyMT6OB5JqVEh1YIWtFMR/igLCaCdC9tw=",
         "owner": "cachix",
         "repo": "cachix",
-        "rev": "894c649f0daaa38bbcfb21de64be47dfa7cd0ec9",
+        "rev": "a66a440c321d35f7193472c317f42a55ccd1cb93",
         "type": "github"
       },
       "original": {
@@ -734,11 +956,11 @@
     "crate2nix_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1779717186,
-        "narHash": "sha256-WAmzV4ohaVEqZ4Zs2G0Gb/t9iY3KuQ7bg3rLNcjIhM4=",
+        "lastModified": 1798304150,
+        "narHash": "sha256-qbqhYSn9IAFogeesVn158zStQ2p518Gl4uKSUGG7Nu8=",
         "owner": "nix-community",
         "repo": "crate2nix",
-        "rev": "c994c83963b42b26f127e9cc50a8c86852db67d0",
+        "rev": "1b70b79fbe84cbffa0d25658719731736042c0ba",
         "type": "github"
       },
       "original": {
@@ -756,8 +978,6 @@
         "flake-parts": "flake-parts_18",
         "nix-test-runner": "nix-test-runner_10",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
@@ -831,8 +1051,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "nixpkgs"
         ],
@@ -853,7 +1071,31 @@
         "type": "github"
       }
     },
-    "crate2nix_2": {
+    "crate2nix_15": {
+      "inputs": {
+        "cachix": "cachix_19",
+        "devshell": "devshell_14",
+        "flake-compat": "flake-compat_25",
+        "flake-parts": "flake-parts_26",
+        "nix-test-runner": "nix-test-runner_14",
+        "nixpkgs": "nixpkgs_35",
+        "pre-commit-hooks": "pre-commit-hooks_14"
+      },
+      "locked": {
+        "lastModified": 1779717186,
+        "narHash": "sha256-WAmzV4ohaVEqZ4Zs2G0Gb/t9iY3KuQ7bg3rLNcjIhM4=",
+        "owner": "nix-community",
+        "repo": "crate2nix",
+        "rev": "c994c83963b42b26f127e9cc50a8c86852db67d0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "crate2nix",
+        "type": "github"
+      }
+    },
+    "crate2nix_16": {
       "flake": false,
       "locked": {
         "lastModified": 1779717186,
@@ -861,6 +1103,56 @@
         "owner": "nix-community",
         "repo": "crate2nix",
         "rev": "c994c83963b42b26f127e9cc50a8c86852db67d0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "crate2nix",
+        "type": "github"
+      }
+    },
+    "crate2nix_17": {
+      "inputs": {
+        "cachix": "cachix_21",
+        "crate2nix_stable": "crate2nix_stable_6",
+        "devshell": "devshell_16",
+        "flake-compat": "flake-compat_27",
+        "flake-parts": "flake-parts_28",
+        "nix-test-runner": "nix-test-runner_16",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "nixpkgs"
+        ],
+        "pre-commit-hooks": "pre-commit-hooks_16"
+      },
+      "locked": {
+        "lastModified": 1772186516,
+        "narHash": "sha256-8s28pzmQ6TOIUzznwFibtW1CMieMUl1rYJIxoQYor58=",
+        "owner": "rossng",
+        "repo": "crate2nix",
+        "rev": "ba5dd398e31ee422fbe021767eb83b0650303a6e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rossng",
+        "repo": "crate2nix",
+        "rev": "ba5dd398e31ee422fbe021767eb83b0650303a6e",
+        "type": "github"
+      }
+    },
+    "crate2nix_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798304150,
+        "narHash": "sha256-qbqhYSn9IAFogeesVn158zStQ2p518Gl4uKSUGG7Nu8=",
+        "owner": "nix-community",
+        "repo": "crate2nix",
+        "rev": "1b70b79fbe84cbffa0d25658719731736042c0ba",
         "type": "github"
       },
       "original": {
@@ -974,13 +1266,21 @@
       }
     },
     "crate2nix_7": {
-      "flake": false,
+      "inputs": {
+        "cachix": "cachix_8",
+        "devshell": "devshell_6",
+        "flake-compat": "flake-compat_11",
+        "flake-parts": "flake-parts_12",
+        "nix-test-runner": "nix-test-runner_6",
+        "nixpkgs": "nixpkgs_15",
+        "pre-commit-hooks": "pre-commit-hooks_6"
+      },
       "locked": {
-        "lastModified": 1798304150,
-        "narHash": "sha256-qbqhYSn9IAFogeesVn158zStQ2p518Gl4uKSUGG7Nu8=",
+        "lastModified": 1779717186,
+        "narHash": "sha256-WAmzV4ohaVEqZ4Zs2G0Gb/t9iY3KuQ7bg3rLNcjIhM4=",
         "owner": "nix-community",
         "repo": "crate2nix",
-        "rev": "1b70b79fbe84cbffa0d25658719731736042c0ba",
+        "rev": "c994c83963b42b26f127e9cc50a8c86852db67d0",
         "type": "github"
       },
       "original": {
@@ -990,19 +1290,40 @@
       }
     },
     "crate2nix_8": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1779717186,
+        "narHash": "sha256-WAmzV4ohaVEqZ4Zs2G0Gb/t9iY3KuQ7bg3rLNcjIhM4=",
+        "owner": "nix-community",
+        "repo": "crate2nix",
+        "rev": "c994c83963b42b26f127e9cc50a8c86852db67d0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "crate2nix",
+        "type": "github"
+      }
+    },
+    "crate2nix_9": {
       "inputs": {
-        "cachix": "cachix_9",
+        "cachix": "cachix_10",
         "crate2nix_stable": "crate2nix_stable_3",
-        "devshell": "devshell_7",
-        "flake-compat": "flake-compat_12",
-        "flake-parts": "flake-parts_13",
-        "nix-test-runner": "nix-test-runner_7",
+        "devshell": "devshell_8",
+        "flake-compat": "flake-compat_13",
+        "flake-parts": "flake-parts_14",
+        "nix-test-runner": "nix-test-runner_8",
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
         ],
-        "pre-commit-hooks": "pre-commit-hooks_7"
+        "pre-commit-hooks": "pre-commit-hooks_8"
       },
       "locked": {
         "lastModified": 1772186516,
@@ -1016,30 +1337,6 @@
         "owner": "rossng",
         "repo": "crate2nix",
         "rev": "ba5dd398e31ee422fbe021767eb83b0650303a6e",
-        "type": "github"
-      }
-    },
-    "crate2nix_9": {
-      "inputs": {
-        "cachix": "cachix_11",
-        "devshell": "devshell_8",
-        "flake-compat": "flake-compat_15",
-        "flake-parts": "flake-parts_16",
-        "nix-test-runner": "nix-test-runner_8",
-        "nixpkgs": "nixpkgs_21",
-        "pre-commit-hooks": "pre-commit-hooks_8"
-      },
-      "locked": {
-        "lastModified": 1779717186,
-        "narHash": "sha256-WAmzV4ohaVEqZ4Zs2G0Gb/t9iY3KuQ7bg3rLNcjIhM4=",
-        "owner": "nix-community",
-        "repo": "crate2nix",
-        "rev": "c994c83963b42b26f127e9cc50a8c86852db67d0",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "crate2nix",
         "type": "github"
       }
     },
@@ -1111,19 +1408,24 @@
     },
     "crate2nix_stable_3": {
       "inputs": {
-        "cachix": "cachix_10",
+        "cachix": "cachix_11",
         "crate2nix_stable": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable"
         ],
-        "devshell": "devshell_6",
-        "flake-compat": "flake-compat_11",
-        "flake-parts": "flake-parts_12",
-        "nix-test-runner": "nix-test-runner_6",
-        "nixpkgs": "nixpkgs_16",
-        "pre-commit-hooks": "pre-commit-hooks_6"
+        "devshell": "devshell_7",
+        "flake-compat": "flake-compat_12",
+        "flake-parts": "flake-parts_13",
+        "nix-test-runner": "nix-test-runner_7",
+        "nixpkgs": "nixpkgs_18",
+        "pre-commit-hooks": "pre-commit-hooks_7"
       },
       "locked": {
         "lastModified": 1769627083,
@@ -1145,8 +1447,6 @@
         "cachix": "cachix_14",
         "crate2nix_stable": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable"
@@ -1155,7 +1455,7 @@
         "flake-compat": "flake-compat_16",
         "flake-parts": "flake-parts_17",
         "nix-test-runner": "nix-test-runner_9",
-        "nixpkgs": "nixpkgs_24",
+        "nixpkgs": "nixpkgs_23",
         "pre-commit-hooks": "pre-commit-hooks_9"
       },
       "locked": {
@@ -1180,8 +1480,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable"
@@ -1192,6 +1490,41 @@
         "nix-test-runner": "nix-test-runner_12",
         "nixpkgs": "nixpkgs_31",
         "pre-commit-hooks": "pre-commit-hooks_12"
+      },
+      "locked": {
+        "lastModified": 1769627083,
+        "narHash": "sha256-SUuruvw1/moNzCZosHaa60QMTL+L9huWdsCBN6XZIic=",
+        "owner": "nix-community",
+        "repo": "crate2nix",
+        "rev": "7c33e664668faecf7655fa53861d7a80c9e464a2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "0.15.0",
+        "repo": "crate2nix",
+        "type": "github"
+      }
+    },
+    "crate2nix_stable_6": {
+      "inputs": {
+        "cachix": "cachix_22",
+        "crate2nix_stable": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable"
+        ],
+        "devshell": "devshell_15",
+        "flake-compat": "flake-compat_26",
+        "flake-parts": "flake-parts_27",
+        "nix-test-runner": "nix-test-runner_15",
+        "nixpkgs": "nixpkgs_38",
+        "pre-commit-hooks": "pre-commit-hooks_15"
       },
       "locked": {
         "lastModified": 1769627083,
@@ -1304,15 +1637,20 @@
     },
     "devenv_4": {
       "inputs": {
-        "cachix": "cachix_8",
-        "crate2nix": "crate2nix_8",
-        "flake-compat": "flake-compat_13",
-        "flake-parts": "flake-parts_14",
+        "cachix": "cachix_9",
+        "crate2nix": "crate2nix_9",
+        "flake-compat": "flake-compat_14",
+        "flake-parts": "flake-parts_15",
         "ghostty": "ghostty_4",
-        "git-hooks": "git-hooks_11",
+        "git-hooks": "git-hooks_12",
         "nix": "nix_4",
         "nixd": "nixd_4",
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "nixpkgs"
         ],
@@ -1344,8 +1682,6 @@
         "nix": "nix_5",
         "nixd": "nixd_5",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "nixpkgs"
         ],
@@ -1380,11 +1716,44 @@
           "substrate",
           "tatara-lisp",
           "substrate",
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay_7"
+      },
+      "locked": {
+        "lastModified": 1778071019,
+        "narHash": "sha256-vb4UzOKKdLext4faiI1KbI0yrTKNdI8wyxHvOMycWd8=",
+        "owner": "cachix",
+        "repo": "devenv",
+        "rev": "a3ebee0b80ce56ae4acba2c971c09ee6eca75338",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "devenv",
+        "rev": "a3ebee0b80ce56ae4acba2c971c09ee6eca75338",
+        "type": "github"
+      }
+    },
+    "devenv_7": {
+      "inputs": {
+        "cachix": "cachix_20",
+        "crate2nix": "crate2nix_17",
+        "flake-compat": "flake-compat_28",
+        "flake-parts": "flake-parts_29",
+        "ghostty": "ghostty_7",
+        "git-hooks": "git-hooks_23",
+        "nix": "nix_7",
+        "nixd": "nixd_7",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
           "tatara-lisp",
           "substrate",
           "nixpkgs"
         ],
-        "rust-overlay": "rust-overlay_7"
+        "rust-overlay": "rust-overlay_8"
       },
       "locked": {
         "lastModified": 1778071019,
@@ -1430,8 +1799,6 @@
       "inputs": {
         "nixpkgs": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "nixpkgs"
@@ -1456,6 +1823,80 @@
         "nixpkgs": [
           "substrate",
           "tatara-lisp",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768818222,
+        "narHash": "sha256-460jc0+CZfyaO8+w8JNtlClB2n4ui1RbHfPTLkpwhU8=",
+        "owner": "numtide",
+        "repo": "devshell",
+        "rev": "255a2b1725a20d060f566e4755dbf571bbbb5f76",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "devshell",
+        "type": "github"
+      }
+    },
+    "devshell_12": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768818222,
+        "narHash": "sha256-460jc0+CZfyaO8+w8JNtlClB2n4ui1RbHfPTLkpwhU8=",
+        "owner": "numtide",
+        "repo": "devshell",
+        "rev": "255a2b1725a20d060f566e4755dbf571bbbb5f76",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "devshell",
+        "type": "github"
+      }
+    },
+    "devshell_13": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768818222,
+        "narHash": "sha256-460jc0+CZfyaO8+w8JNtlClB2n4ui1RbHfPTLkpwhU8=",
+        "owner": "numtide",
+        "repo": "devshell",
+        "rev": "255a2b1725a20d060f566e4755dbf571bbbb5f76",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "devshell",
+        "type": "github"
+      }
+    },
+    "devshell_14": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "crate2nix",
@@ -1476,7 +1917,7 @@
         "type": "github"
       }
     },
-    "devshell_12": {
+    "devshell_15": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -1504,7 +1945,7 @@
         "type": "github"
       }
     },
-    "devshell_13": {
+    "devshell_16": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -1635,6 +2076,37 @@
     "devshell_6": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768818222,
+        "narHash": "sha256-460jc0+CZfyaO8+w8JNtlClB2n4ui1RbHfPTLkpwhU8=",
+        "owner": "numtide",
+        "repo": "devshell",
+        "rev": "255a2b1725a20d060f566e4755dbf571bbbb5f76",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "devshell",
+        "type": "github"
+      }
+    },
+    "devshell_7": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -1656,34 +2128,16 @@
         "type": "github"
       }
     },
-    "devshell_7": {
-      "inputs": {
-        "nixpkgs": [
-          "substrate",
-          "devenv",
-          "crate2nix",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1768818222,
-        "narHash": "sha256-460jc0+CZfyaO8+w8JNtlClB2n4ui1RbHfPTLkpwhU8=",
-        "owner": "numtide",
-        "repo": "devshell",
-        "rev": "255a2b1725a20d060f566e4755dbf571bbbb5f76",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "devshell",
-        "type": "github"
-      }
-    },
     "devshell_8": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
           "crate2nix",
           "nixpkgs"
         ]
@@ -1706,8 +2160,6 @@
       "inputs": {
         "nixpkgs": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable",
@@ -1729,6 +2181,22 @@
       }
     },
     "engenho": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794217287,
+        "narHash": "sha256-pBR5YeQSRdaoL/qggyKa+KqirQlOC5BOht5d5Zam/PA=",
+        "owner": "pleme-io",
+        "repo": "engenho",
+        "rev": "2eae4b564e6297d5de21c40b072d9712ae610043",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "engenho",
+        "type": "github"
+      }
+    },
+    "engenho_2": {
       "flake": false,
       "locked": {
         "lastModified": 1794217287,
@@ -1775,11 +2243,11 @@
         "rust-analyzer-src": "rust-analyzer-src_2"
       },
       "locked": {
-        "lastModified": 1786005881,
-        "narHash": "sha256-Bj3VKIiwX1daO4vOIyAM507A65J0aaRSctc87kiT7H4=",
+        "lastModified": 1798376076,
+        "narHash": "sha256-L8YUqQKQT4o8sHc/4ZFOBtEqdZxzWbcYExMCAff3PRI=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "a7c3ef79859bf024cdc865a0ed8f14a4e3f31099",
+        "rev": "67c4d7923cd6474b91bfb9a775a0dd65f6f80d74",
         "type": "github"
       },
       "original": {
@@ -1800,6 +2268,33 @@
         "rust-analyzer-src": "rust-analyzer-src_3"
       },
       "locked": {
+        "lastModified": 1786005881,
+        "narHash": "sha256-Bj3VKIiwX1daO4vOIyAM507A65J0aaRSctc87kiT7H4=",
+        "owner": "nix-community",
+        "repo": "fenix",
+        "rev": "a7c3ef79859bf024cdc865a0ed8f14a4e3f31099",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "fenix",
+        "type": "github"
+      }
+    },
+    "fenix_4": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "nixpkgs"
+        ],
+        "rust-analyzer-src": "rust-analyzer-src_4"
+      },
+      "locked": {
         "lastModified": 1780314950,
         "narHash": "sha256-1y6LHeumqA2lnUZap2yor+g4jMFtno5mx119LEv+dQQ=",
         "owner": "nix-community",
@@ -1813,7 +2308,7 @@
         "type": "github"
       }
     },
-    "fenix_4": {
+    "fenix_5": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -1821,7 +2316,7 @@
           "substrate",
           "nixpkgs"
         ],
-        "rust-analyzer-src": "rust-analyzer-src_4"
+        "rust-analyzer-src": "rust-analyzer-src_5"
       },
       "locked": {
         "lastModified": 1786005881,
@@ -1837,7 +2332,7 @@
         "type": "github"
       }
     },
-    "fenix_5": {
+    "fenix_6": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -1847,7 +2342,7 @@
           "substrate",
           "nixpkgs"
         ],
-        "rust-analyzer-src": "rust-analyzer-src_5"
+        "rust-analyzer-src": "rust-analyzer-src_6"
       },
       "locked": {
         "lastModified": 1780314950,
@@ -1924,6 +2419,20 @@
       }
     },
     "flake-compat_13": {
+      "locked": {
+        "lastModified": 1733328505,
+        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
+        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
+        "revCount": 69,
+        "type": "tarball",
+        "url": "https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.1.0/01948eb7-9cba-704f-bbf3-3fa956735b52/source.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz"
+      }
+    },
+    "flake-compat_14": {
       "flake": false,
       "locked": {
         "lastModified": 1767039857,
@@ -1939,7 +2448,7 @@
         "type": "github"
       }
     },
-    "flake-compat_14": {
+    "flake-compat_15": {
       "flake": false,
       "locked": {
         "lastModified": 1761588595,
@@ -1953,20 +2462,6 @@
         "owner": "edolstra",
         "repo": "flake-compat",
         "type": "github"
-      }
-    },
-    "flake-compat_15": {
-      "locked": {
-        "lastModified": 1733328505,
-        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
-        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
-        "revCount": 69,
-        "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.1.0/01948eb7-9cba-704f-bbf3-3fa956735b52/source.tar.gz"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz"
       }
     },
     "flake-compat_16": {
@@ -2102,6 +2597,80 @@
       }
     },
     "flake-compat_24": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1761588595,
+        "narHash": "sha256-XKUZz9zewJNUj46b4AJdiRZJAvSZ0Dqj2BNfXvFlJC4=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "f387cd2afec9419c8ee37694406ca490c3f34ee5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_25": {
+      "locked": {
+        "lastModified": 1733328505,
+        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
+        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
+        "revCount": 69,
+        "type": "tarball",
+        "url": "https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.1.0/01948eb7-9cba-704f-bbf3-3fa956735b52/source.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz"
+      }
+    },
+    "flake-compat_26": {
+      "locked": {
+        "lastModified": 1733328505,
+        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
+        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
+        "revCount": 69,
+        "type": "tarball",
+        "url": "https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.1.0/01948eb7-9cba-704f-bbf3-3fa956735b52/source.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz"
+      }
+    },
+    "flake-compat_27": {
+      "locked": {
+        "lastModified": 1733328505,
+        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
+        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
+        "revCount": 69,
+        "type": "tarball",
+        "url": "https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.1.0/01948eb7-9cba-704f-bbf3-3fa956735b52/source.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz"
+      }
+    },
+    "flake-compat_28": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_29": {
       "flake": false,
       "locked": {
         "lastModified": 1761588595,
@@ -2294,6 +2863,37 @@
     "flake-parts_12": {
       "inputs": {
         "nixpkgs-lib": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768135262,
+        "narHash": "sha256-PVvu7OqHBGWN16zSi6tEmPwwHQ4rLPU9Plvs8/1TUBY=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "80daad04eddbbf5a4d883996a73f3f542fa437ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_13": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -2315,9 +2915,14 @@
         "type": "github"
       }
     },
-    "flake-parts_13": {
+    "flake-parts_14": {
       "inputs": {
         "nixpkgs-lib": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -2338,9 +2943,14 @@
         "type": "github"
       }
     },
-    "flake-parts_14": {
+    "flake-parts_15": {
       "inputs": {
         "nixpkgs-lib": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
@@ -2360,42 +2970,24 @@
         "type": "github"
       }
     },
-    "flake-parts_15": {
-      "inputs": {
-        "nixpkgs-lib": [
-          "substrate",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
     "flake-parts_16": {
       "inputs": {
         "nixpkgs-lib": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
-          "crate2nix",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1768135262,
-        "narHash": "sha256-PVvu7OqHBGWN16zSi6tEmPwwHQ4rLPU9Plvs8/1TUBY=",
+        "lastModified": 1778716662,
+        "narHash": "sha256-m1Yf0wZ8j1OHjTc2UwHwyQRSnNeSgLJOd7q5Y45hzi4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "80daad04eddbbf5a4d883996a73f3f542fa437ac",
+        "rev": "f7c1a2d347e4c52d5fb8d10cb4d94b5884e546fb",
         "type": "github"
       },
       "original": {
@@ -2407,8 +2999,6 @@
     "flake-parts_17": {
       "inputs": {
         "nixpkgs-lib": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -2434,8 +3024,6 @@
       "inputs": {
         "nixpkgs-lib": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "nixpkgs"
@@ -2458,8 +3046,6 @@
     "flake-parts_19": {
       "inputs": {
         "nixpkgs-lib": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
@@ -2504,17 +3090,15 @@
       "inputs": {
         "nixpkgs-lib": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1778716662,
-        "narHash": "sha256-m1Yf0wZ8j1OHjTc2UwHwyQRSnNeSgLJOd7q5Y45hzi4=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "f7c1a2d347e4c52d5fb8d10cb4d94b5884e546fb",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -2526,8 +3110,6 @@
     "flake-parts_21": {
       "inputs": {
         "nixpkgs-lib": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "crate2nix",
@@ -2551,8 +3133,6 @@
     "flake-parts_22": {
       "inputs": {
         "nixpkgs-lib": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -2582,8 +3162,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "nixpkgs"
@@ -2606,8 +3184,6 @@
     "flake-parts_24": {
       "inputs": {
         "nixpkgs-lib": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -2635,8 +3211,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "nixpkgs"
         ]
       },
@@ -2646,6 +3220,112 @@
         "owner": "hercules-ci",
         "repo": "flake-parts",
         "rev": "f7c1a2d347e4c52d5fb8d10cb4d94b5884e546fb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_26": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768135262,
+        "narHash": "sha256-PVvu7OqHBGWN16zSi6tEmPwwHQ4rLPU9Plvs8/1TUBY=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "80daad04eddbbf5a4d883996a73f3f542fa437ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_27": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768135262,
+        "narHash": "sha256-PVvu7OqHBGWN16zSi6tEmPwwHQ4rLPU9Plvs8/1TUBY=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "80daad04eddbbf5a4d883996a73f3f542fa437ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_28": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768135262,
+        "narHash": "sha256-PVvu7OqHBGWN16zSi6tEmPwwHQ4rLPU9Plvs8/1TUBY=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "80daad04eddbbf5a4d883996a73f3f542fa437ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_29": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1777678872,
+        "narHash": "sha256-EPIFsulyon7Z1vLQq5Fk64GR8L7cQsT+IPhcsukVbgk=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "5250617bffd85403b14dbf43c3870e7f255d2c16",
         "type": "github"
       },
       "original": {
@@ -2671,6 +3351,31 @@
         "owner": "hercules-ci",
         "repo": "flake-parts",
         "rev": "80daad04eddbbf5a4d883996a73f3f542fa437ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_30": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1778716662,
+        "narHash": "sha256-m1Yf0wZ8j1OHjTc2UwHwyQRSnNeSgLJOd7q5Y45hzi4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f7c1a2d347e4c52d5fb8d10cb4d94b5884e546fb",
         "type": "github"
       },
       "original": {
@@ -2735,11 +3440,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1778716662,
-        "narHash": "sha256-m1Yf0wZ8j1OHjTc2UwHwyQRSnNeSgLJOd7q5Y45hzi4=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "f7c1a2d347e4c52d5fb8d10cb4d94b5884e546fb",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -2843,9 +3548,9 @@
         "type": "github"
       }
     },
-    "flake-utils_2": {
+    "flake-utils_10": {
       "inputs": {
-        "systems": "systems_3"
+        "systems": "systems_15"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -2853,6 +3558,42 @@
         "owner": "numtide",
         "repo": "flake-utils",
         "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "flake-utils_11": {
+      "inputs": {
+        "systems": "systems_17"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "flake-utils_2": {
+      "inputs": {
+        "systems": "systems_3"
+      },
+      "locked": {
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
         "type": "github"
       },
       "original": {
@@ -2899,14 +3640,14 @@
     },
     "flake-utils_5": {
       "inputs": {
-        "systems": "systems_8"
+        "systems": "systems_7"
       },
       "locked": {
-        "lastModified": 1794427683,
-        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "cd489559845d81f673a12885576016c65cbe9363",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
         "type": "github"
       },
       "original": {
@@ -2938,11 +3679,11 @@
         "systems": "systems_11"
       },
       "locked": {
-        "lastModified": 1731533236,
-        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
         "type": "github"
       },
       "original": {
@@ -3087,10 +3828,10 @@
     },
     "ghostty_4": {
       "inputs": {
-        "flake-compat": "flake-compat_14",
-        "home-manager": "home-manager_4",
-        "nixpkgs": "nixpkgs_17",
-        "systems": "systems_7",
+        "flake-compat": "flake-compat_15",
+        "home-manager": "home-manager_5",
+        "nixpkgs": "nixpkgs_19",
+        "systems": "systems_8",
         "zig": "zig_5",
         "zon2nix": "zon2nix_3"
       },
@@ -3112,7 +3853,7 @@
       "inputs": {
         "flake-compat": "flake-compat_19",
         "home-manager": "home-manager_6",
-        "nixpkgs": "nixpkgs_25",
+        "nixpkgs": "nixpkgs_24",
         "systems": "systems_10",
         "zig": "zig_7",
         "zon2nix": "zon2nix_4"
@@ -3139,6 +3880,29 @@
         "systems": "systems_13",
         "zig": "zig_9",
         "zon2nix": "zon2nix_5"
+      },
+      "locked": {
+        "lastModified": 1777773742,
+        "narHash": "sha256-dZFc+8az7BUIs8+v45XqNnY5G6oXEwVfVVHZQuATSGQ=",
+        "owner": "ghostty-org",
+        "repo": "ghostty",
+        "rev": "1547dd667ab6d1f4ebcdc7282adc54c95752ee67",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ghostty-org",
+        "repo": "ghostty",
+        "type": "github"
+      }
+    },
+    "ghostty_7": {
+      "inputs": {
+        "flake-compat": "flake-compat_29",
+        "home-manager": "home-manager_10",
+        "nixpkgs": "nixpkgs_39",
+        "systems": "systems_16",
+        "zig": "zig_11",
+        "zon2nix": "zon2nix_6"
       },
       "locked": {
         "lastModified": 1777773742,
@@ -3182,19 +3946,27 @@
     "git-hooks_10": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
-          "crate2nix_stable",
           "cachix",
           "flake-compat"
         ],
-        "gitignore": "gitignore_14",
+        "gitignore": "gitignore_15",
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
-          "crate2nix_stable",
           "cachix",
           "nixpkgs"
         ]
@@ -3216,12 +3988,66 @@
     "git-hooks_11": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "cachix",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_16",
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "cachix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1765404074,
+        "narHash": "sha256-+ZDU2d+vzWkEJiqprvV5PR26DVFN2vgddwG5SnPZcUM=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "2d6f58930fbcd82f6f9fd59fb6d13e37684ca529",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "git-hooks_12": {
+      "inputs": {
+        "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "flake-compat"
         ],
-        "gitignore": "gitignore_17",
+        "gitignore": "gitignore_19",
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
@@ -3241,43 +4067,9 @@
         "type": "github"
       }
     },
-    "git-hooks_12": {
-      "inputs": {
-        "flake-compat": [
-          "substrate",
-          "tatara-lisp",
-          "crate2nix",
-          "cachix",
-          "flake-compat"
-        ],
-        "gitignore": "gitignore_18",
-        "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
-          "crate2nix",
-          "cachix",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1765404074,
-        "narHash": "sha256-+ZDU2d+vzWkEJiqprvV5PR26DVFN2vgddwG5SnPZcUM=",
-        "owner": "cachix",
-        "repo": "git-hooks.nix",
-        "rev": "2d6f58930fbcd82f6f9fd59fb6d13e37684ca529",
-        "type": "github"
-      },
-      "original": {
-        "owner": "cachix",
-        "repo": "git-hooks.nix",
-        "type": "github"
-      }
-    },
     "git-hooks_13": {
       "inputs": {
         "flake-compat": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -3286,8 +4078,6 @@
         ],
         "gitignore": "gitignore_20",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -3313,8 +4103,6 @@
       "inputs": {
         "flake-compat": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable",
@@ -3323,8 +4111,6 @@
         ],
         "gitignore": "gitignore_21",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -3351,15 +4137,11 @@
       "inputs": {
         "flake-compat": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "flake-compat"
         ],
         "gitignore": "gitignore_24",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
@@ -3384,16 +4166,12 @@
         "flake-compat": [
           "substrate",
           "tatara-lisp",
-          "substrate",
-          "tatara-lisp",
           "crate2nix",
           "cachix",
           "flake-compat"
         ],
         "gitignore": "gitignore_25",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "crate2nix",
@@ -3421,8 +4199,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "cachix",
@@ -3430,8 +4206,6 @@
         ],
         "gitignore": "gitignore_27",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -3461,8 +4235,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable",
@@ -3471,8 +4243,6 @@
         ],
         "gitignore": "gitignore_28",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -3503,15 +4273,11 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "flake-compat"
         ],
         "gitignore": "gitignore_31",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -3559,6 +4325,160 @@
         "owner": "cachix",
         "repo": "git-hooks.nix",
         "rev": "2d6f58930fbcd82f6f9fd59fb6d13e37684ca529",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "git-hooks_20": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "cachix",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_32",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "cachix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1765404074,
+        "narHash": "sha256-+ZDU2d+vzWkEJiqprvV5PR26DVFN2vgddwG5SnPZcUM=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "2d6f58930fbcd82f6f9fd59fb6d13e37684ca529",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "git-hooks_21": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "cachix",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_34",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "cachix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1765404074,
+        "narHash": "sha256-+ZDU2d+vzWkEJiqprvV5PR26DVFN2vgddwG5SnPZcUM=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "2d6f58930fbcd82f6f9fd59fb6d13e37684ca529",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "git-hooks_22": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "cachix",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_35",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "cachix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1765404074,
+        "narHash": "sha256-+ZDU2d+vzWkEJiqprvV5PR26DVFN2vgddwG5SnPZcUM=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "2d6f58930fbcd82f6f9fd59fb6d13e37684ca529",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "git-hooks_23": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_38",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1776796298,
+        "narHash": "sha256-PcRvlWayisPSjd0UcRQbhG8Oqw78AcPE6x872cPRHN8=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "3cfd774b0a530725a077e17354fbdb87ea1c4aad",
         "type": "github"
       },
       "original": {
@@ -3782,16 +4702,22 @@
     "git-hooks_9": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
           "substrate",
-          "devenv",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "crate2nix",
           "cachix",
           "flake-compat"
         ],
         "gitignore": "gitignore_13",
         "nixpkgs": [
+          "pleme-linker",
           "substrate",
-          "devenv",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "crate2nix",
           "cachix",
           "nixpkgs"
@@ -3921,8 +4847,11 @@
     "gitignore_13": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
           "substrate",
-          "devenv",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "crate2nix",
           "cachix",
           "git-hooks",
@@ -3946,12 +4875,13 @@
     "gitignore_14": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
           "substrate",
-          "devenv",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "crate2nix",
-          "crate2nix_stable",
-          "cachix",
-          "git-hooks",
+          "pre-commit-hooks",
           "nixpkgs"
         ]
       },
@@ -3972,6 +4902,72 @@
     "gitignore_15": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "cachix",
+          "git-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_16": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "cachix",
+          "git-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_17": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -3994,61 +4990,18 @@
         "type": "github"
       }
     },
-    "gitignore_16": {
+    "gitignore_18": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
           "pre-commit-hooks",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1709087332,
-        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
-        "owner": "hercules-ci",
-        "repo": "gitignore.nix",
-        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "gitignore.nix",
-        "type": "github"
-      }
-    },
-    "gitignore_17": {
-      "inputs": {
-        "nixpkgs": [
-          "substrate",
-          "devenv",
-          "git-hooks",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1709087332,
-        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
-        "owner": "hercules-ci",
-        "repo": "gitignore.nix",
-        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "gitignore.nix",
-        "type": "github"
-      }
-    },
-    "gitignore_18": {
-      "inputs": {
-        "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
-          "crate2nix",
-          "cachix",
-          "git-hooks",
           "nixpkgs"
         ]
       },
@@ -4069,10 +5022,14 @@
     "gitignore_19": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
-          "crate2nix",
-          "pre-commit-hooks",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "git-hooks",
           "nixpkgs"
         ]
       },
@@ -4121,8 +5078,6 @@
       "inputs": {
         "nixpkgs": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "cachix",
@@ -4147,8 +5102,6 @@
     "gitignore_21": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -4176,8 +5129,6 @@
       "inputs": {
         "nixpkgs": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable",
@@ -4203,8 +5154,6 @@
       "inputs": {
         "nixpkgs": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "pre-commit-hooks",
@@ -4229,8 +5178,6 @@
       "inputs": {
         "nixpkgs": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "git-hooks",
           "nixpkgs"
@@ -4253,8 +5200,6 @@
     "gitignore_25": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "crate2nix",
@@ -4282,8 +5227,6 @@
         "nixpkgs": [
           "substrate",
           "tatara-lisp",
-          "substrate",
-          "tatara-lisp",
           "crate2nix",
           "pre-commit-hooks",
           "nixpkgs"
@@ -4306,8 +5249,6 @@
     "gitignore_27": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -4338,8 +5279,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable",
@@ -4365,8 +5304,6 @@
     "gitignore_29": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -4423,6 +5360,198 @@
           "substrate",
           "tatara-lisp",
           "substrate",
+          "devenv",
+          "crate2nix",
+          "pre-commit-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_31": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "git-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_32": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "cachix",
+          "git-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_33": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "pre-commit-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_34": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "cachix",
+          "git-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_35": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "cachix",
+          "git-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_36": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "pre-commit-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_37": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
           "tatara-lisp",
           "substrate",
           "devenv",
@@ -4445,7 +5574,7 @@
         "type": "github"
       }
     },
-    "gitignore_31": {
+    "gitignore_38": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -4681,10 +5810,53 @@
         "type": "github"
       }
     },
+    "helmworks_3": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793260464,
+        "narHash": "sha256-PUwFrMtwtcCFR/JPXGe1OrrteQryVXqVpJpWTQQpeF0=",
+        "owner": "pleme-io",
+        "repo": "helmworks",
+        "rev": "1141ff120a1dc725c3e6b0d59d538c074dfd4c19",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "helmworks",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
           "pleme-linker",
+          "substrate",
+          "devenv",
+          "ghostty",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1770586272,
+        "narHash": "sha256-Ucci8mu8QfxwzyfER2DQDbvW9t1BnTUJhBmY7ybralo=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "b1f916ba052341edc1f80d4b2399f1092a4873ca",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "home-manager_10": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -4757,6 +5929,36 @@
     "home-manager_4": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1780883961,
+        "narHash": "sha256-WU6SUrESuPiEXEUvX4D51AgWrXRJty+sLJBwBaDBGqE=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "4eb4fec41674d5b059aa2eedf0f98453890546fa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "4eb4fec41674d5b059aa2eedf0f98453890546fa",
+        "type": "github"
+      }
+    },
+    "home-manager_5": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -4777,33 +5979,9 @@
         "type": "github"
       }
     },
-    "home-manager_5": {
-      "inputs": {
-        "nixpkgs": [
-          "substrate",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1780883961,
-        "narHash": "sha256-WU6SUrESuPiEXEUvX4D51AgWrXRJty+sLJBwBaDBGqE=",
-        "owner": "nix-community",
-        "repo": "home-manager",
-        "rev": "4eb4fec41674d5b059aa2eedf0f98453890546fa",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "home-manager",
-        "rev": "4eb4fec41674d5b059aa2eedf0f98453890546fa",
-        "type": "github"
-      }
-    },
     "home-manager_6": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -4827,8 +6005,6 @@
     "home-manager_7": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "nixpkgs"
         ]
@@ -4854,8 +6030,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "ghostty",
           "nixpkgs"
@@ -4872,6 +6046,30 @@
       "original": {
         "owner": "nix-community",
         "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "home-manager_9": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1780883961,
+        "narHash": "sha256-WU6SUrESuPiEXEUvX4D51AgWrXRJty+sLJBwBaDBGqE=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "4eb4fec41674d5b059aa2eedf0f98453890546fa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "4eb4fec41674d5b059aa2eedf0f98453890546fa",
         "type": "github"
       }
     },
@@ -4956,6 +6154,9 @@
     "nix-darwin_2": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "nixpkgs"
         ]
@@ -4976,6 +6177,28 @@
       }
     },
     "nix-darwin_3": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1780789116,
+        "narHash": "sha256-+/LcDMJGYQVLp3ECZ1jBhj3GcQU+Yt+OTsDsQFz8cMs=",
+        "owner": "LnL7",
+        "repo": "nix-darwin",
+        "rev": "731951a251ca96cbd12a8e1bde63737e21947644",
+        "type": "github"
+      },
+      "original": {
+        "owner": "LnL7",
+        "repo": "nix-darwin",
+        "rev": "731951a251ca96cbd12a8e1bde63737e21947644",
+        "type": "github"
+      }
+    },
+    "nix-darwin_4": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -5064,6 +6287,54 @@
       }
     },
     "nix-test-runner_13": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1588761593,
+        "narHash": "sha256-FKJykltAN/g3eIceJl4SfDnnyuH2jHImhMrXS2KvGIs=",
+        "owner": "stoeffel",
+        "repo": "nix-test-runner",
+        "rev": "c45d45b11ecef3eb9d834c3b6304c05c49b06ca2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "stoeffel",
+        "repo": "nix-test-runner",
+        "type": "github"
+      }
+    },
+    "nix-test-runner_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1588761593,
+        "narHash": "sha256-FKJykltAN/g3eIceJl4SfDnnyuH2jHImhMrXS2KvGIs=",
+        "owner": "stoeffel",
+        "repo": "nix-test-runner",
+        "rev": "c45d45b11ecef3eb9d834c3b6304c05c49b06ca2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "stoeffel",
+        "repo": "nix-test-runner",
+        "type": "github"
+      }
+    },
+    "nix-test-runner_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1588761593,
+        "narHash": "sha256-FKJykltAN/g3eIceJl4SfDnnyuH2jHImhMrXS2KvGIs=",
+        "owner": "stoeffel",
+        "repo": "nix-test-runner",
+        "rev": "c45d45b11ecef3eb9d834c3b6304c05c49b06ca2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "stoeffel",
+        "repo": "nix-test-runner",
+        "type": "github"
+      }
+    },
+    "nix-test-runner_16": {
       "flake": false,
       "locked": {
         "lastModified": 1588761593,
@@ -5347,6 +6618,82 @@
     "nix_4": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "flake-compat"
+        ],
+        "flake-parts": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "flake-parts"
+        ],
+        "git-hooks-nix": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "git-hooks"
+        ],
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "nixpkgs"
+        ],
+        "nixpkgs-23-11": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv"
+        ],
+        "nixpkgs-regression": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv"
+        ]
+      },
+      "locked": {
+        "lastModified": 1776511668,
+        "narHash": "sha256-g2KEBuHpc3a56c+jPcg0+w6LSuIj6f+zzdztLCOyIhc=",
+        "owner": "cachix",
+        "repo": "nix",
+        "rev": "42d4b7de21c15f28c568410f4383fa06a8458a40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "ref": "devenv-2.34",
+        "repo": "nix",
+        "type": "github"
+      }
+    },
+    "nix_5": {
+      "inputs": {
+        "flake-compat": [
           "substrate",
           "devenv",
           "flake-compat"
@@ -5390,7 +6737,7 @@
         "type": "github"
       }
     },
-    "nix_5": {
+    "nix_6": {
       "inputs": {
         "flake-compat": [
           "substrate",
@@ -5448,7 +6795,7 @@
         "type": "github"
       }
     },
-    "nix_6": {
+    "nix_7": {
       "inputs": {
         "flake-compat": [
           "substrate",
@@ -5599,11 +6946,16 @@
     "nixd_4": {
       "inputs": {
         "flake-parts": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "flake-parts"
         ],
-        "nixpkgs": "nixpkgs_18",
+        "nixpkgs": "nixpkgs_20",
         "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
@@ -5624,12 +6976,10 @@
       "inputs": {
         "flake-parts": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "flake-parts"
         ],
-        "nixpkgs": "nixpkgs_26",
+        "nixpkgs": "nixpkgs_25",
         "treefmt-nix": "treefmt-nix_5"
       },
       "locked": {
@@ -5652,13 +7002,39 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "flake-parts"
         ],
         "nixpkgs": "nixpkgs_33",
         "treefmt-nix": "treefmt-nix_6"
+      },
+      "locked": {
+        "lastModified": 1777345723,
+        "narHash": "sha256-BhY3D5DhpDnnUcaY+AL/cpyYX+OIjQgnAkbPLZ08C38=",
+        "owner": "nix-community",
+        "repo": "nixd",
+        "rev": "6bf30951a3dc407a798d30db427e3f96ac9b39f5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixd",
+        "type": "github"
+      }
+    },
+    "nixd_7": {
+      "inputs": {
+        "flake-parts": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "flake-parts"
+        ],
+        "nixpkgs": "nixpkgs_40",
+        "treefmt-nix": "treefmt-nix_7"
       },
       "locked": {
         "lastModified": 1777345723,
@@ -5766,6 +7142,22 @@
     },
     "nixpkgs_15": {
       "locked": {
+        "lastModified": 1769433173,
+        "narHash": "sha256-Gf1dFYgD344WZ3q0LPlRoWaNdNQq8kSBDLEWulRQSEs=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "13b0f9e6ac78abbbb736c635d87845c4f4bee51b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_16": {
+      "locked": {
         "lastModified": 1765186076,
         "narHash": "sha256-hM20uyap1a0M9d344I692r+ik4gTMyj60cQWO+hAYP8=",
         "owner": "NixOS",
@@ -5780,7 +7172,23 @@
         "type": "github"
       }
     },
-    "nixpkgs_16": {
+    "nixpkgs_17": {
+      "locked": {
+        "lastModified": 1765186076,
+        "narHash": "sha256-hM20uyap1a0M9d344I692r+ik4gTMyj60cQWO+hAYP8=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "addf7cf5f383a3101ecfba091b98d0a1263dc9b8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_18": {
       "locked": {
         "lastModified": 1769433173,
         "narHash": "sha256-Gf1dFYgD344WZ3q0LPlRoWaNdNQq8kSBDLEWulRQSEs=",
@@ -5796,7 +7204,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_17": {
+    "nixpkgs_19": {
       "locked": {
         "lastModified": 1770537093,
         "narHash": "sha256-XV30uo8tXuxdzuV8l3sojmlPRLd/8tpMsOp4lNzLGUo=",
@@ -5807,35 +7215,6 @@
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
-      }
-    },
-    "nixpkgs_18": {
-      "locked": {
-        "lastModified": 1776877367,
-        "narHash": "sha256-wMN1gM00sUQ2KC9CNr/XEOGdfOrl67PabIRv9AYayTo=",
-        "rev": "0726a0ecb6d4e08f6adced58726b95db924cef57",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.05pre985613.0726a0ecb6d4/nixexprs.tar.xz"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
-      }
-    },
-    "nixpkgs_19": {
-      "locked": {
-        "lastModified": 1780453794,
-        "narHash": "sha256-bXMRa9VTsHSPXL4Cw8R6JJLQeY3Y/IP4+YJCYVmQ7FY=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "6b316287bae2ee04c9b93c8c858d930fd07d7338",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "6b316287bae2ee04c9b93c8c858d930fd07d7338",
-        "type": "github"
       }
     },
     "nixpkgs_2": {
@@ -5856,6 +7235,19 @@
     },
     "nixpkgs_20": {
       "locked": {
+        "lastModified": 1776877367,
+        "narHash": "sha256-wMN1gM00sUQ2KC9CNr/XEOGdfOrl67PabIRv9AYayTo=",
+        "rev": "0726a0ecb6d4e08f6adced58726b95db924cef57",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.05pre985613.0726a0ecb6d4/nixexprs.tar.xz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs_21": {
+      "locked": {
         "lastModified": 1765186076,
         "narHash": "sha256-hM20uyap1a0M9d344I692r+ik4gTMyj60cQWO+hAYP8=",
         "owner": "NixOS",
@@ -5866,22 +7258,6 @@
       "original": {
         "owner": "NixOS",
         "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_21": {
-      "locked": {
-        "lastModified": 1769433173,
-        "narHash": "sha256-Gf1dFYgD344WZ3q0LPlRoWaNdNQq8kSBDLEWulRQSEs=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "13b0f9e6ac78abbbb736c635d87845c4f4bee51b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixpkgs-unstable",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -5904,22 +7280,6 @@
     },
     "nixpkgs_23": {
       "locked": {
-        "lastModified": 1765186076,
-        "narHash": "sha256-hM20uyap1a0M9d344I692r+ik4gTMyj60cQWO+hAYP8=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "addf7cf5f383a3101ecfba091b98d0a1263dc9b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_24": {
-      "locked": {
         "lastModified": 1769433173,
         "narHash": "sha256-Gf1dFYgD344WZ3q0LPlRoWaNdNQq8kSBDLEWulRQSEs=",
         "owner": "NixOS",
@@ -5934,7 +7294,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_25": {
+    "nixpkgs_24": {
       "locked": {
         "lastModified": 1770537093,
         "narHash": "sha256-XV30uo8tXuxdzuV8l3sojmlPRLd/8tpMsOp4lNzLGUo=",
@@ -5947,7 +7307,7 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
       }
     },
-    "nixpkgs_26": {
+    "nixpkgs_25": {
       "locked": {
         "lastModified": 1776877367,
         "narHash": "sha256-wMN1gM00sUQ2KC9CNr/XEOGdfOrl67PabIRv9AYayTo=",
@@ -5958,6 +7318,22 @@
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs_26": {
+      "locked": {
+        "lastModified": 1780453794,
+        "narHash": "sha256-bXMRa9VTsHSPXL4Cw8R6JJLQeY3Y/IP4+YJCYVmQ7FY=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "6b316287bae2ee04c9b93c8c858d930fd07d7338",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "6b316287bae2ee04c9b93c8c858d930fd07d7338",
+        "type": "github"
       }
     },
     "nixpkgs_27": {
@@ -6082,6 +7458,99 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
       }
     },
+    "nixpkgs_34": {
+      "locked": {
+        "lastModified": 1765186076,
+        "narHash": "sha256-hM20uyap1a0M9d344I692r+ik4gTMyj60cQWO+hAYP8=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "addf7cf5f383a3101ecfba091b98d0a1263dc9b8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_35": {
+      "locked": {
+        "lastModified": 1769433173,
+        "narHash": "sha256-Gf1dFYgD344WZ3q0LPlRoWaNdNQq8kSBDLEWulRQSEs=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "13b0f9e6ac78abbbb736c635d87845c4f4bee51b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_36": {
+      "locked": {
+        "lastModified": 1765186076,
+        "narHash": "sha256-hM20uyap1a0M9d344I692r+ik4gTMyj60cQWO+hAYP8=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "addf7cf5f383a3101ecfba091b98d0a1263dc9b8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_37": {
+      "locked": {
+        "lastModified": 1765186076,
+        "narHash": "sha256-hM20uyap1a0M9d344I692r+ik4gTMyj60cQWO+hAYP8=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "addf7cf5f383a3101ecfba091b98d0a1263dc9b8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_38": {
+      "locked": {
+        "lastModified": 1769433173,
+        "narHash": "sha256-Gf1dFYgD344WZ3q0LPlRoWaNdNQq8kSBDLEWulRQSEs=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "13b0f9e6ac78abbbb736c635d87845c4f4bee51b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_39": {
+      "locked": {
+        "lastModified": 1770537093,
+        "narHash": "sha256-XV30uo8tXuxdzuV8l3sojmlPRLd/8tpMsOp4lNzLGUo=",
+        "rev": "fef9403a3e4d31b0a23f0bacebbec52c248fbb51",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.05pre942631.fef9403a3e4d/nixexprs.tar.xz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
+      }
+    },
     "nixpkgs_4": {
       "locked": {
         "lastModified": 1770537093,
@@ -6093,6 +7562,19 @@
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs_40": {
+      "locked": {
+        "lastModified": 1776877367,
+        "narHash": "sha256-wMN1gM00sUQ2KC9CNr/XEOGdfOrl67PabIRv9AYayTo=",
+        "rev": "0726a0ecb6d4e08f6adced58726b95db924cef57",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.05pre985613.0726a0ecb6d4/nixexprs.tar.xz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
       }
     },
     "nixpkgs_5": {
@@ -6177,11 +7659,11 @@
         "substrate": "substrate"
       },
       "locked": {
-        "lastModified": 1797511097,
-        "narHash": "sha256-5bcmeCPGe4+iGajC3ZmkL7kJMqxKgzly8TszoymJiVA=",
+        "lastModified": 1798517490,
+        "narHash": "sha256-0HRFpxPBG/QoOU+snRgVw4awTy742GHueDcakc55FXM=",
         "owner": "pleme-io",
         "repo": "pleme-linker",
-        "rev": "48f240c8aa312f0bc9fab02dd7d9bd290a7b9f2f",
+        "rev": "3451fecc1d4e851129f0a945cf621b383e734ada",
         "type": "github"
       },
       "original": {
@@ -6228,16 +7710,12 @@
       "inputs": {
         "flake-compat": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "flake-compat"
         ],
         "gitignore": "gitignore_23",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -6263,15 +7741,11 @@
         "flake-compat": [
           "substrate",
           "tatara-lisp",
-          "substrate",
-          "tatara-lisp",
           "crate2nix",
           "flake-compat"
         ],
         "gitignore": "gitignore_26",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "crate2nix",
@@ -6298,8 +7772,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable",
@@ -6307,8 +7779,6 @@
         ],
         "gitignore": "gitignore_29",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -6338,13 +7808,121 @@
           "substrate",
           "tatara-lisp",
           "substrate",
+          "devenv",
+          "crate2nix",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_30",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1769069492,
+        "narHash": "sha256-Efs3VUPelRduf3PpfPP2ovEB4CXT7vHf8W+xc49RL/U=",
+        "owner": "cachix",
+        "repo": "pre-commit-hooks.nix",
+        "rev": "a1ef738813b15cf8ec759bdff5761b027e3e1d23",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "pre-commit-hooks.nix",
+        "type": "github"
+      }
+    },
+    "pre-commit-hooks_14": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_33",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "crate2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1769069492,
+        "narHash": "sha256-Efs3VUPelRduf3PpfPP2ovEB4CXT7vHf8W+xc49RL/U=",
+        "owner": "cachix",
+        "repo": "pre-commit-hooks.nix",
+        "rev": "a1ef738813b15cf8ec759bdff5761b027e3e1d23",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "pre-commit-hooks.nix",
+        "type": "github"
+      }
+    },
+    "pre-commit-hooks_15": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "flake-compat"
+        ],
+        "gitignore": "gitignore_36",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "crate2nix",
+          "crate2nix_stable",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1769069492,
+        "narHash": "sha256-Efs3VUPelRduf3PpfPP2ovEB4CXT7vHf8W+xc49RL/U=",
+        "owner": "cachix",
+        "repo": "pre-commit-hooks.nix",
+        "rev": "a1ef738813b15cf8ec759bdff5761b027e3e1d23",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "pre-commit-hooks.nix",
+        "type": "github"
+      }
+    },
+    "pre-commit-hooks_16": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
           "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
           "flake-compat"
         ],
-        "gitignore": "gitignore_30",
+        "gitignore": "gitignore_37",
         "nixpkgs": [
           "substrate",
           "tatara-lisp",
@@ -6511,18 +8089,22 @@
     "pre-commit-hooks_6": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
           "substrate",
-          "devenv",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "crate2nix",
-          "crate2nix_stable",
           "flake-compat"
         ],
-        "gitignore": "gitignore_15",
+        "gitignore": "gitignore_14",
         "nixpkgs": [
+          "pleme-linker",
           "substrate",
-          "devenv",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "crate2nix",
-          "crate2nix_stable",
           "nixpkgs"
         ]
       },
@@ -6543,16 +8125,28 @@
     "pre-commit-hooks_7": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
+          "crate2nix_stable",
           "flake-compat"
         ],
-        "gitignore": "gitignore_16",
+        "gitignore": "gitignore_17",
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
+          "crate2nix_stable",
           "nixpkgs"
         ]
       },
@@ -6573,15 +8167,25 @@
     "pre-commit-hooks_8": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
           "crate2nix",
           "flake-compat"
         ],
-        "gitignore": "gitignore_19",
+        "gitignore": "gitignore_18",
         "nixpkgs": [
+          "pleme-linker",
           "substrate",
           "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
           "crate2nix",
           "nixpkgs"
         ]
@@ -6604,8 +8208,6 @@
       "inputs": {
         "flake-compat": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "crate2nix",
           "crate2nix_stable",
@@ -6613,8 +8215,6 @@
         ],
         "gitignore": "gitignore_22",
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "crate2nix",
@@ -6636,6 +8236,110 @@
         "type": "github"
       }
     },
+    "pyproject-build-systems": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "nixpkgs"
+        ],
+        "pyproject-nix": [
+          "pleme-linker",
+          "substrate",
+          "pyproject-nix"
+        ],
+        "uv2nix": [
+          "pleme-linker",
+          "substrate",
+          "uv2nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794012432,
+        "narHash": "sha256-zBKFTg7tEGApNt+CEKI5+WNNomD5MZqYNBr+r6/Bmdg=",
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "rev": "bdbc5f8dd2ad6136bb2ccecb14f6ec343965b194",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "type": "github"
+      }
+    },
+    "pyproject-build-systems_2": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "nixpkgs"
+        ],
+        "pyproject-nix": [
+          "substrate",
+          "pyproject-nix"
+        ],
+        "uv2nix": [
+          "substrate",
+          "uv2nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794012432,
+        "narHash": "sha256-zBKFTg7tEGApNt+CEKI5+WNNomD5MZqYNBr+r6/Bmdg=",
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "rev": "bdbc5f8dd2ad6136bb2ccecb14f6ec343965b194",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "type": "github"
+      }
+    },
+    "pyproject-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793820880,
+        "narHash": "sha256-NUMabnvaL/0Ah9WM9pBMXEp+dQjMSYjezZ/fNjXouLQ=",
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "rev": "d43f0e74444c1f266c640fc49ce6ce6fb69d33c3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "type": "github"
+      }
+    },
+    "pyproject-nix_2": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793820880,
+        "narHash": "sha256-NUMabnvaL/0Ah9WM9pBMXEp+dQjMSYjezZ/fNjXouLQ=",
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "rev": "d43f0e74444c1f266c640fc49ce6ce6fb69d33c3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "devenv": "devenv",
@@ -6649,7 +8353,7 @@
           "nixpkgs"
         ],
         "pleme-linker": "pleme-linker",
-        "substrate": "substrate_3"
+        "substrate": "substrate_4"
       }
     },
     "rust-analyzer-src": {
@@ -6672,6 +8376,23 @@
     "rust-analyzer-src_2": {
       "flake": false,
       "locked": {
+        "lastModified": 1798309429,
+        "narHash": "sha256-q/tzVdThSqY/Y/EtNFduCMGMtP0Oeq9SF2UPrvR9PGA=",
+        "owner": "rust-lang",
+        "repo": "rust-analyzer",
+        "rev": "28ea28964d5e8630bceedf6edb1bc86b325add4a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rust-lang",
+        "ref": "nightly",
+        "repo": "rust-analyzer",
+        "type": "github"
+      }
+    },
+    "rust-analyzer-src_3": {
+      "flake": false,
+      "locked": {
         "lastModified": 1785960076,
         "narHash": "sha256-+Xej+akyhjZIFnsEIZLO3c6YNvlnKB3rFMzsprQCyDM=",
         "owner": "rust-lang",
@@ -6686,7 +8407,7 @@
         "type": "github"
       }
     },
-    "rust-analyzer-src_3": {
+    "rust-analyzer-src_4": {
       "flake": false,
       "locked": {
         "lastModified": 1780260465,
@@ -6703,7 +8424,7 @@
         "type": "github"
       }
     },
-    "rust-analyzer-src_4": {
+    "rust-analyzer-src_5": {
       "flake": false,
       "locked": {
         "lastModified": 1785960076,
@@ -6720,7 +8441,7 @@
         "type": "github"
       }
     },
-    "rust-analyzer-src_5": {
+    "rust-analyzer-src_6": {
       "flake": false,
       "locked": {
         "lastModified": 1780260465,
@@ -6830,6 +8551,11 @@
     "rust-overlay_5": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "nixpkgs"
@@ -6853,6 +8579,28 @@
       "inputs": {
         "nixpkgs": [
           "substrate",
+          "devenv",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1777778183,
+        "narHash": "sha256-Lqv9MZO0XAGcMbXJU+ULBSMD41Pf391uJehylUQKe7Y=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "dbba5f888c82ef3ce594c451c33ac2474eb80847",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_7": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
           "tatara-lisp",
           "substrate",
           "devenv",
@@ -6873,7 +8621,7 @@
         "type": "github"
       }
     },
-    "rust-overlay_7": {
+    "rust-overlay_8": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -6907,6 +8655,29 @@
         ]
       },
       "locked": {
+        "lastModified": 1798453743,
+        "narHash": "sha256-BgiVlosYnFYmHoLD0SyHEXOqcX43wPgHhlASTqFWXls=",
+        "owner": "pleme-io",
+        "repo": "skill-lint",
+        "rev": "6e071037e27d0e949c78aeb7c5776259fa990360",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "skill-lint",
+        "type": "github"
+      }
+    },
+    "skill-lint_2": {
+      "inputs": {
+        "substrate": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate"
+        ]
+      },
+      "locked": {
         "lastModified": 1785202027,
         "narHash": "sha256-juluOQ9dKQL3suDI1wyyPSSEUP5NujzLOUe7ggdKU2I=",
         "owner": "pleme-io",
@@ -6920,18 +8691,18 @@
         "type": "github"
       }
     },
-    "skill-lint_2": {
+    "skill-lint_3": {
       "inputs": {
         "substrate": [
           "substrate"
         ]
       },
       "locked": {
-        "lastModified": 1797949146,
-        "narHash": "sha256-iysXHosO2II5DEhOQnxPtXkEpsmIUqVPl7PZzj61NVs=",
+        "lastModified": 1798453743,
+        "narHash": "sha256-BgiVlosYnFYmHoLD0SyHEXOqcX43wPgHhlASTqFWXls=",
         "owner": "pleme-io",
         "repo": "skill-lint",
-        "rev": "19c35d470ff89d14a467dd15904fc5e297a9afc0",
+        "rev": "6e071037e27d0e949c78aeb7c5776259fa990360",
         "type": "github"
       },
       "original": {
@@ -6940,7 +8711,7 @@
         "type": "github"
       }
     },
-    "skill-lint_3": {
+    "skill-lint_4": {
       "inputs": {
         "substrate": [
           "substrate",
@@ -6972,15 +8743,18 @@
         "home-manager": "home-manager_2",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs_6",
+        "pyproject-build-systems": "pyproject-build-systems",
+        "pyproject-nix": "pyproject-nix",
         "skill-lint": "skill-lint",
-        "tatara-lisp": "tatara-lisp"
+        "tatara-lisp": "tatara-lisp",
+        "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797433066,
-        "narHash": "sha256-w7rgT5zRxYy2Oulr0ZjW2UvwXJ5p8h41VUESBKthhyM=",
+        "lastModified": 1798507093,
+        "narHash": "sha256-6L7/NJYdlf8ANsAQInvD9wYiT5sNXEeFPeGOCh3btsk=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "42cc24be4c8bf34e44fab7c3d0721f594d0acd56",
+        "rev": "05a7d335f5ffe460ae1053b405fc956d609a24de",
         "type": "github"
       },
       "original": {
@@ -6996,8 +8770,42 @@
         "fenix": "fenix_3",
         "flake-parts": "flake-parts_11",
         "flake-utils": "flake-utils_4",
+        "home-manager": "home-manager_4",
+        "nix-darwin": "nix-darwin_2",
         "nixpkgs": [
           "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "nixpkgs"
+        ],
+        "skill-lint": "skill-lint_2",
+        "tatara-lisp": "tatara-lisp_2"
+      },
+      "locked": {
+        "lastModified": 1796983725,
+        "narHash": "sha256-B6FEIyXzX3EmuXsKmnN/yiLN3mvg78zi+5r+NvYiXvw=",
+        "owner": "pleme-io",
+        "repo": "substrate",
+        "rev": "d36dd813e9ff82bb582d030097fab930c9749d97",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "substrate",
+        "type": "github"
+      }
+    },
+    "substrate_3": {
+      "inputs": {
+        "crate2nix": "crate2nix_8",
+        "devenv": "devenv_4",
+        "fenix": "fenix_4",
+        "flake-parts": "flake-parts_16",
+        "flake-utils": "flake-utils_6",
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "nixpkgs"
@@ -7017,58 +8825,30 @@
         "type": "github"
       }
     },
-    "substrate_3": {
-      "inputs": {
-        "crate2nix": "crate2nix_7",
-        "devenv": "devenv_4",
-        "fenix": [
-          "fenix"
-        ],
-        "flake-parts": "flake-parts_15",
-        "flake-utils": "flake-utils_5",
-        "home-manager": "home-manager_5",
-        "nix-darwin": "nix-darwin_2",
-        "nixpkgs": "nixpkgs_19",
-        "skill-lint": "skill-lint_2",
-        "tatara-lisp": "tatara-lisp_2"
-      },
-      "locked": {
-        "lastModified": 1798389154,
-        "narHash": "sha256-5rND7lp32VrHTCUe1ZGKIGEoxrRFT7SGfWm5vgrtBK8=",
-        "owner": "pleme-io",
-        "repo": "substrate",
-        "rev": "14408314d8a72195cf389fb0a662fcfca72ccef3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pleme-io",
-        "repo": "substrate",
-        "type": "github"
-      }
-    },
     "substrate_4": {
       "inputs": {
         "crate2nix": "crate2nix_10",
         "devenv": "devenv_5",
-        "fenix": "fenix_4",
+        "fenix": [
+          "fenix"
+        ],
         "flake-parts": "flake-parts_20",
         "flake-utils": "flake-utils_7",
         "home-manager": "home-manager_7",
         "nix-darwin": "nix-darwin_3",
-        "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
-          "nixpkgs"
-        ],
+        "nixpkgs": "nixpkgs_26",
+        "pyproject-build-systems": "pyproject-build-systems_2",
+        "pyproject-nix": "pyproject-nix_2",
         "skill-lint": "skill-lint_3",
-        "tatara-lisp": "tatara-lisp_3"
+        "tatara-lisp": "tatara-lisp_3",
+        "uv2nix": "uv2nix_2"
       },
       "locked": {
-        "lastModified": 1796983725,
-        "narHash": "sha256-B6FEIyXzX3EmuXsKmnN/yiLN3mvg78zi+5r+NvYiXvw=",
+        "lastModified": 1798507093,
+        "narHash": "sha256-6L7/NJYdlf8ANsAQInvD9wYiT5sNXEeFPeGOCh3btsk=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "d36dd813e9ff82bb582d030097fab930c9749d97",
+        "rev": "05a7d335f5ffe460ae1053b405fc956d609a24de",
         "type": "github"
       },
       "original": {
@@ -7084,6 +8864,37 @@
         "fenix": "fenix_5",
         "flake-parts": "flake-parts_25",
         "flake-utils": "flake-utils_9",
+        "home-manager": "home-manager_9",
+        "nix-darwin": "nix-darwin_4",
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "nixpkgs"
+        ],
+        "skill-lint": "skill-lint_4",
+        "tatara-lisp": "tatara-lisp_4"
+      },
+      "locked": {
+        "lastModified": 1796983725,
+        "narHash": "sha256-B6FEIyXzX3EmuXsKmnN/yiLN3mvg78zi+5r+NvYiXvw=",
+        "owner": "pleme-io",
+        "repo": "substrate",
+        "rev": "d36dd813e9ff82bb582d030097fab930c9749d97",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "substrate",
+        "type": "github"
+      }
+    },
+    "substrate_6": {
+      "inputs": {
+        "crate2nix": "crate2nix_16",
+        "devenv": "devenv_7",
+        "fenix": "fenix_6",
+        "flake-parts": "flake-parts_30",
+        "flake-utils": "flake-utils_11",
         "nixpkgs": [
           "substrate",
           "tatara-lisp",
@@ -7139,11 +8950,11 @@
     },
     "systems_11": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
@@ -7198,6 +9009,52 @@
         "type": "github"
       }
     },
+    "systems_15": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_16": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_17": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
     "systems_2": {
       "flake": false,
       "locked": {
@@ -7216,11 +9073,11 @@
     },
     "systems_3": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
@@ -7276,7 +9133,6 @@
       }
     },
     "systems_7": {
-      "flake": false,
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
@@ -7292,12 +9148,13 @@
       }
     },
     "systems_8": {
+      "flake": false,
       "locked": {
-        "lastModified": 1791244623,
-        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
         "type": "github"
       },
       "original": {
@@ -7324,6 +9181,30 @@
     "tameshi": {
       "inputs": {
         "substrate": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "blue",
+          "substrate"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793394257,
+        "narHash": "sha256-ZUGonz19ox8P2ZsPuaawRHzrLAn5DQXVpx77DL7xlNY=",
+        "owner": "pleme-io",
+        "repo": "tameshi",
+        "rev": "b17a3ead95e2476bc4d62e7507a0d27b72915d81",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "tameshi",
+        "type": "github"
+      }
+    },
+    "tameshi_2": {
+      "inputs": {
+        "substrate": [
           "substrate",
           "tatara-lisp",
           "blue",
@@ -7346,7 +9227,15 @@
     },
     "tatara-lisp": {
       "inputs": {
+        "blue": "blue",
         "crate2nix": "crate2nix_4",
+        "fenix": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "fenix"
+        ],
         "flake-utils": "flake-utils_3",
         "nixpkgs": [
           "pleme-linker",
@@ -7354,37 +9243,6 @@
           "nixpkgs"
         ],
         "substrate": "substrate_2"
-      },
-      "locked": {
-        "lastModified": 1785293824,
-        "narHash": "sha256-P3zsG3aURhceHJuIwH6+vUTE5KTkAQWmjKhR3gpeUJ8=",
-        "owner": "pleme-io",
-        "repo": "tatara-lisp",
-        "rev": "afb0d5ef0a63be2503ea3196c8e3e42903745a0b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pleme-io",
-        "repo": "tatara-lisp",
-        "type": "github"
-      }
-    },
-    "tatara-lisp_2": {
-      "inputs": {
-        "blue": "blue",
-        "crate2nix": "crate2nix_9",
-        "fenix": [
-          "substrate",
-          "tatara-lisp",
-          "substrate",
-          "fenix"
-        ],
-        "flake-utils": "flake-utils_6",
-        "nixpkgs": [
-          "substrate",
-          "nixpkgs"
-        ],
-        "substrate": "substrate_4"
       },
       "locked": {
         "lastModified": 1798302382,
@@ -7400,17 +9258,75 @@
         "type": "github"
       }
     },
+    "tatara-lisp_2": {
+      "inputs": {
+        "crate2nix": "crate2nix_7",
+        "flake-utils": "flake-utils_5",
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "nixpkgs"
+        ],
+        "substrate": "substrate_3"
+      },
+      "locked": {
+        "lastModified": 1785293824,
+        "narHash": "sha256-P3zsG3aURhceHJuIwH6+vUTE5KTkAQWmjKhR3gpeUJ8=",
+        "owner": "pleme-io",
+        "repo": "tatara-lisp",
+        "rev": "afb0d5ef0a63be2503ea3196c8e3e42903745a0b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "tatara-lisp",
+        "type": "github"
+      }
+    },
     "tatara-lisp_3": {
       "inputs": {
+        "blue": "blue_2",
         "crate2nix": "crate2nix_12",
+        "fenix": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "fenix"
+        ],
         "flake-utils": "flake-utils_8",
+        "nixpkgs": [
+          "substrate",
+          "nixpkgs"
+        ],
+        "substrate": "substrate_5"
+      },
+      "locked": {
+        "lastModified": 1798302382,
+        "narHash": "sha256-/28R4J+IozbT66FEZ8IPR/JuBSyVJtpbb7K9MF8BNEM=",
+        "owner": "pleme-io",
+        "repo": "tatara-lisp",
+        "rev": "632a2c350179e31434683f4e4f47607e32b11085",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "tatara-lisp",
+        "type": "github"
+      }
+    },
+    "tatara-lisp_4": {
+      "inputs": {
+        "crate2nix": "crate2nix_15",
+        "flake-utils": "flake-utils_10",
         "nixpkgs": [
           "substrate",
           "tatara-lisp",
           "substrate",
           "nixpkgs"
         ],
-        "substrate": "substrate_5"
+        "substrate": "substrate_6"
       },
       "locked": {
         "lastModified": 1785293824,
@@ -7427,6 +9343,60 @@
       }
     },
     "tatara-rust-ast": {
+      "inputs": {
+        "crate2nix": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "blue",
+          "crate2nix"
+        ],
+        "fenix": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "blue",
+          "tatara-rust-ast",
+          "substrate",
+          "fenix"
+        ],
+        "flake-utils": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "blue",
+          "flake-utils"
+        ],
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "blue",
+          "nixpkgs"
+        ],
+        "substrate": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "blue",
+          "substrate"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795002155,
+        "narHash": "sha256-Cs1GwV/4Ed+OIipjfMsIHoIRgex6MEtIXMNHneo3bvM=",
+        "owner": "pleme-io",
+        "repo": "tatara-rust-ast",
+        "rev": "1435588295de034992a26ffc9c8b018a3b308510",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pleme-io",
+        "repo": "tatara-rust-ast",
+        "type": "github"
+      }
+    },
+    "tatara-rust-ast_2": {
       "inputs": {
         "crate2nix": [
           "substrate",
@@ -7550,6 +9520,11 @@
     "treefmt-nix_4": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "nixd",
@@ -7573,8 +9548,6 @@
     "treefmt-nix_5": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "nixd",
@@ -7601,6 +9574,31 @@
           "substrate",
           "tatara-lisp",
           "substrate",
+          "devenv",
+          "nixd",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1775636079,
+        "narHash": "sha256-pc20NRoMdiar8oPQceQT47UUZMBTiMdUuWrYu2obUP0=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "790751ff7fd3801feeaf96d7dc416a8d581265ba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_7": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
           "tatara-lisp",
           "substrate",
           "devenv",
@@ -7619,6 +9617,58 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "uv2nix": {
+      "inputs": {
+        "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "nixpkgs"
+        ],
+        "pyproject-nix": [
+          "pleme-linker",
+          "substrate",
+          "pyproject-nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793272761,
+        "narHash": "sha256-3CE1CEwprYlHRlRVkXDkhqec0jjF9Cti7tdk8vVDsCM=",
+        "owner": "pyproject-nix",
+        "repo": "uv2nix",
+        "rev": "c361746c7d630d98b972378290547c8d35542a7a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "uv2nix",
+        "type": "github"
+      }
+    },
+    "uv2nix_2": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "nixpkgs"
+        ],
+        "pyproject-nix": [
+          "substrate",
+          "pyproject-nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793272761,
+        "narHash": "sha256-3CE1CEwprYlHRlRVkXDkhqec0jjF9Cti7tdk8vVDsCM=",
+        "owner": "pyproject-nix",
+        "repo": "uv2nix",
+        "rev": "c361746c7d630d98b972378290547c8d35542a7a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "uv2nix",
         "type": "github"
       }
     },
@@ -7661,6 +9711,79 @@
       }
     },
     "zig_10": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "ghostty",
+          "zon2nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1777234348,
+        "narHash": "sha256-fKw44a4qbUuI5eTG8k0gPbqMV5TOrjYF35PBzsYgd2U=",
+        "ref": "refs/heads/main",
+        "rev": "2c781c0609ecda600ab98f98cca417bbd981bd53",
+        "revCount": 1677,
+        "type": "git",
+        "url": "https://codeberg.org/jcollie/zig-overlay.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/jcollie/zig-overlay.git"
+      }
+    },
+    "zig_11": {
+      "inputs": {
+        "flake-compat": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "ghostty",
+          "flake-compat"
+        ],
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "ghostty",
+          "nixpkgs"
+        ],
+        "systems": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "devenv",
+          "ghostty",
+          "systems"
+        ]
+      },
+      "locked": {
+        "lastModified": 1776789209,
+        "narHash": "sha256-G6B7Q4TXn7MZ1mB+f9rymjsYF5PLWoSvmbxijb/99bw=",
+        "owner": "mitchellh",
+        "repo": "zig-overlay",
+        "rev": "14fe971844e841297ddd2ce9783d6892b467af39",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mitchellh",
+        "repo": "zig-overlay",
+        "type": "github"
+      }
+    },
+    "zig_12": {
       "inputs": {
         "nixpkgs": [
           "substrate",
@@ -7787,18 +9910,33 @@
     "zig_5": {
       "inputs": {
         "flake-compat": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
           "flake-compat"
         ],
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
           "nixpkgs"
         ],
         "systems": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -7822,6 +9960,11 @@
     "zig_6": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -7847,23 +9990,17 @@
       "inputs": {
         "flake-compat": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "ghostty",
           "flake-compat"
         ],
         "nixpkgs": [
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "ghostty",
           "nixpkgs"
         ],
         "systems": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -7887,8 +10024,6 @@
     "zig_8": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -7916,8 +10051,6 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "ghostty",
           "flake-compat"
@@ -7926,15 +10059,11 @@
           "substrate",
           "tatara-lisp",
           "substrate",
-          "tatara-lisp",
-          "substrate",
           "devenv",
           "ghostty",
           "nixpkgs"
         ],
         "systems": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "tatara-lisp",
           "substrate",
@@ -8014,6 +10143,11 @@
     "zon2nix_3": {
       "inputs": {
         "nixpkgs": [
+          "pleme-linker",
+          "substrate",
+          "tatara-lisp",
+          "substrate",
+          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -8039,8 +10173,6 @@
     "zon2nix_4": {
       "inputs": {
         "nixpkgs": [
-          "substrate",
-          "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
@@ -8069,13 +10201,40 @@
           "substrate",
           "tatara-lisp",
           "substrate",
+          "devenv",
+          "ghostty",
+          "nixpkgs"
+        ],
+        "zig": "zig_10"
+      },
+      "locked": {
+        "lastModified": 1777314365,
+        "narHash": "sha256-eLxQaD0wc96Neqkln8wHS0rNq/chPODifFkhwrwilEU=",
+        "owner": "jcollie",
+        "repo": "zon2nix",
+        "rev": "a5a1d412ad1ab6305511997bbc92b3a9dd6cb784",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jcollie",
+        "ref": "main",
+        "repo": "zon2nix",
+        "type": "github"
+      }
+    },
+    "zon2nix_6": {
+      "inputs": {
+        "nixpkgs": [
+          "substrate",
+          "tatara-lisp",
+          "substrate",
           "tatara-lisp",
           "substrate",
           "devenv",
           "ghostty",
           "nixpkgs"
         ],
-        "zig": "zig_10"
+        "zig": "zig_12"
       },
       "locked": {
         "lastModified": 1777314365,
