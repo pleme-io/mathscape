@@ -5781,11 +5781,11 @@
     "helmworks": {
       "flake": false,
       "locked": {
-        "lastModified": 1798197928,
-        "narHash": "sha256-vD1XT+IMNcL0UlKzUuN2eOCPq3LSkAVUWrGoQtNE6Eg=",
+        "lastModified": 1798586970,
+        "narHash": "sha256-f8UXQ+YG6kwYRc8CbPo0qH84n/5bee36aY3ao4/RUqo=",
         "owner": "pleme-io",
         "repo": "helmworks",
-        "rev": "0e2c775bca837d25075e6f59486c88cfab668444",
+        "rev": "e9d80ca670b7de74ae721b59c2c268c20565cb30",
         "type": "github"
       },
       "original": {
